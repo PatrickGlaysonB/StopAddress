@@ -1,0 +1,37 @@
+# Зависимости
+node_modules/
+
+# Сборка
+dist/
+
+# Секреты и окружение
+.env
+.env.*
+*.pem
+*.key
+
+# Логи и кэш
+*.log
+npm-debug.log*
+.DS_Store
+
+# Локальные артефакты тестов/скриншотов
+.test-output.txt
+.test-output/
+screenshots/
+refs/
+
+# Браузерные профили Playwright (содержат данные тестов, не в репо)
+scripts/profile/
+scripts/profile-debug/
+
+# Тестовые экспорты адресной книги (содержат личные данные)
+scripts/book.json
+
+# Скомпилированные исполняемые файлы
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.local
