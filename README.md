@@ -29,7 +29,7 @@ An offline-first PWA that protects you from cryptocurrency address-swap (spoofin
 
 ## Architecture
 
-- **100% client-side, no backend, no analytics, no network calls.** All data (book, history, settings) is stored locally in IndexedDB. The app works fully offline after the first visit (service worker).
+- **100% client-side, no backend.** All data (book, history, settings) is stored locally in IndexedDB and is never transmitted. The app works fully offline after the first visit (service worker). The only external request is the optional Cloudflare Web Analytics page-view beacon (no address data is ever sent).
 - React 18 + TypeScript, Vite, plain CSS (design tokens, light/dark themes).
 - Crypto validation: `viem` (EVM), `@scure/base` (bech32 / Base58Check), `jsqr` (QR).
 
